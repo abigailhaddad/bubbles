@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D3 Bubble Chart Force Explorer</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>D3 Bubble Chart Force Explorer</h1>
+        </header>
+        
+        <div class="main-content">
+            <div class="controls-panel">
+                <h3>Simulation Controls</h3>
+                
+                <div class="control-group">
+                    <label for="xForceStrength">X-Axis Force Strength: <span id="xForceStrengthValue">0.5</span></label>
+                    <input type="range" id="xForceStrength" min="0" max="2" value="0.5" step="0.01">
+                </div>
+                
+                <div class="control-group">
+                    <label for="yForceStrength">Y-Axis Force Strength: <span id="yForceStrengthValue">0.1</span></label>
+                    <input type="range" id="yForceStrength" min="0" max="1" value="0.1" step="0.01">
+                </div>
+                
+                <div class="control-group">
+                    <label for="collisionStrength">Collision Strength: <span id="collisionStrengthValue">1</span></label>
+                    <input type="range" id="collisionStrength" min="0" max="3" value="1" step="0.1">
+                </div>
+                
+                <div class="control-group">
+                    <label for="maxBubbleSize">Max Bubble Size: <span id="maxBubbleSizeValue">60</span></label>
+                    <input type="range" id="maxBubbleSize" min="20" max="100" value="60" step="5">
+                </div>
+                
+                <div class="control-group">
+                    <label for="datasetSize">Number of Bubbles: <span id="datasetSizeValue">40</span></label>
+                    <input type="range" id="datasetSize" min="5" max="100" value="40" step="5">
+                </div>
+                
+                <button id="resetDefaults">Reset to Defaults</button>
+            </div>
+            
+            <div class="visualization-wrapper">
+                <div class="visualization">
+                    <svg id="bubbleChart"></svg>
+                </div>
+                
+                <div class="info-panel">
+                    <h3>How it works</h3>
+                    <p>Each bubble represents a data point with random size and position. Adjust the parameters to see how they affect the layout:</p>
+                    <ul>
+                        <li><strong>X-Axis Force</strong>: How much bubbles want to stay at their correct X position (0 = free floating, 2 = very sticky)</li>
+                        <li><strong>Y-Axis Force</strong>: How much bubbles want to stay centered vertically</li>
+                        <li><strong>Collision Strength</strong>: How hard bubbles push each other away (0 = overlap allowed, 3 = strong avoidance)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="bubble-chart.js"></script>
+</body>
+</html>

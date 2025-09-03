@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Party of 1",
+    "category": "Size 1",
+    "magnitude": 28.97,
+    "percentage": 0.21729201548727808,
+    "description": "4 tables, avg bill: $7.24"
+  },
+  {
+    "name": "Party of 2",
+    "category": "Size 2",
+    "magnitude": 2565.89,
+    "percentage": 0.16571919173482894,
+    "description": "156 tables, avg bill: $16.45"
+  },
+  {
+    "name": "Party of 3",
+    "category": "Size 3",
+    "magnitude": 884.55,
+    "percentage": 0.15215685473711835,
+    "description": "38 tables, avg bill: $23.28"
+  },
+  {
+    "name": "Party of 4",
+    "category": "Size 4",
+    "magnitude": 1058.7,
+    "percentage": 0.14594900639351333,
+    "description": "37 tables, avg bill: $28.61"
+  },
+  {
+    "name": "Party of 5",
+    "category": "Size 5",
+    "magnitude": 150.34,
+    "percentage": 0.14149548965142023,
+    "description": "5 tables, avg bill: $30.07"
+  },
+  {
+    "name": "Party of 6",
+    "category": "Size 6",
+    "magnitude": 139.32,
+    "percentage": 0.1562292007202838,
+    "description": "4 tables, avg bill: $34.83"
+  }
+]

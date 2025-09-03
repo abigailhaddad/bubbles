@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Thur Lunch",
+    "category": "Lunch",
+    "magnitude": 1077.55,
+    "percentage": 0.16130073601617106,
+    "description": "Avg party size: 2.5, 61 tables"
+  },
+  {
+    "name": "Thur Dinner",
+    "category": "Dinner",
+    "magnitude": 18.78,
+    "percentage": 0.1597444089456869,
+    "description": "Avg party size: 2.0, 1 tables"
+  },
+  {
+    "name": "Fri Lunch",
+    "category": "Lunch",
+    "magnitude": 89.92,
+    "percentage": 0.18876488829484336,
+    "description": "Avg party size: 2.0, 7 tables"
+  },
+  {
+    "name": "Fri Dinner",
+    "category": "Dinner",
+    "magnitude": 235.95999999999998,
+    "percentage": 0.1589161106560163,
+    "description": "Avg party size: 2.2, 12 tables"
+  },
+  {
+    "name": "Sat Dinner",
+    "category": "Dinner",
+    "magnitude": 1778.3999999999999,
+    "percentage": 0.15315171638777816,
+    "description": "Avg party size: 2.5, 87 tables"
+  },
+  {
+    "name": "Sun Dinner",
+    "category": "Dinner",
+    "magnitude": 1627.16,
+    "percentage": 0.16689728635113457,
+    "description": "Avg party size: 2.8, 76 tables"
+  }
+]

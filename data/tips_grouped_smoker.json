@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Thur - Smoking",
+    "category": "Smoking",
+    "magnitude": 326.24,
+    "percentage": 0.16386327213341778,
+    "description": "17 tables, avg tip: $3.03"
+  },
+  {
+    "name": "Fri - Smoking",
+    "category": "Smoking",
+    "magnitude": 252.2,
+    "percentage": 0.1747830519933362,
+    "description": "15 tables, avg tip: $2.71"
+  },
+  {
+    "name": "Sat - Smoking",
+    "category": "Smoking",
+    "magnitude": 893.6199999999999,
+    "percentage": 0.14790606514920884,
+    "description": "42 tables, avg tip: $2.88"
+  },
+  {
+    "name": "Sun - Smoking",
+    "category": "Smoking",
+    "magnitude": 458.28,
+    "percentage": 0.1872503162523543,
+    "description": "19 tables, avg tip: $3.52"
+  },
+  {
+    "name": "Thur - Non-smoking",
+    "category": "Non-smoking",
+    "magnitude": 770.0899999999999,
+    "percentage": 0.1602980817703115,
+    "description": "45 tables, avg tip: $2.67"
+  },
+  {
+    "name": "Fri - Non-smoking",
+    "category": "Non-smoking",
+    "magnitude": 73.67999999999999,
+    "percentage": 0.15165044150901397,
+    "description": "4 tables, avg tip: $2.81"
+  },
+  {
+    "name": "Sat - Non-smoking",
+    "category": "Non-smoking",
+    "magnitude": 884.7800000000001,
+    "percentage": 0.15804765754377625,
+    "description": "45 tables, avg tip: $3.10"
+  },
+  {
+    "name": "Sun - Non-smoking",
+    "category": "Non-smoking",
+    "magnitude": 1168.88,
+    "percentage": 0.1601129430507281,
+    "description": "57 tables, avg tip: $3.17"
+  }
+]
